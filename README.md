@@ -9,7 +9,7 @@ The individual contribution focuses on implementing a **SMOTE + Decision Tree mo
 
 ## 🚀 Live Dashboard
 
-👉 [Open the Dashboard](https://your-app-name.streamlit.app) ← *(update this link after deploying)*
+👉 [Open the Dashboard](https://youth-unemployment-dashboard-sl.streamlit.app/)
 
 ---
 
